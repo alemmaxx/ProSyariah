@@ -21,10 +21,10 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
 ├──────────────┼────────────────────────────┤
 │ App ID:      │                            │
 └──────────────┴────────────────────────────┘
-[36m[1mi  hosting:[22m[39m adding files to version [0/1175] ([1m[32m0%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [204/1144] ([1m[32m17%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [666/1144] ([1m[32m58%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [1140/1144] ([1m[32m99%[39m[22m)
+[36m[1mi  hosting:[22m[39m adding files to version [0/1178] ([1m[32m0%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [190/1149] ([1m[32m16%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [596/1149] ([1m[32m51%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [1087/1149] ([1m[32m94%[39m[22m)
 [36m[1mi  hosting:[22m[39m upload complete
 [32m[1m✔  hosting[prosyariah]:[22m[39m file upload complete
 [36m[1mi  hosting[prosyariah]:[22m[39m finalizing version...
@@ -39,5 +39,5 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
 exit=0
 firestore rules OK
   Robot Auto hidup: 2 akaun · jenis: Isyarat/Champion/Berita, Isyarat/Champion/Berita
-  Robot Auto masuk: 5352 MTT Shipping and Logistics (Berita)
-✓ Notifikasi push: 2 akaun dalam Firestore, 1 dengan phone berdaftar, 4 notifikasi dihantar, Robot Auto 1 posisi baharu
+  Robot Auto masuk: 0196 QES Group (Berita)
+✓ Notifikasi push: 2 akaun dalam Firestore, 1 dengan phone berdaftar, 3 notifikasi dihantar, Robot Auto 1 posisi baharu

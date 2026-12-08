@@ -3620,6 +3620,11 @@
 "type": "Common Stock"
 },
 {
+"code": "5358",
+"name": "Big Caring Group Bhd",
+"type": "Common Stock"
+},
+{
 "code": "5359",
 "name": "IOIPG Malaysia Real Estate Investment Trust",
 "type": "Common Stock"
@@ -4622,11 +4627,6 @@
 {
 "code": "7216",
 "name": "Kawan Food Bhd",
-"type": "Common Stock"
-},
-{
-"code": "7217",
-"name": "Eonmetall Group Bhd",
 "type": "Common Stock"
 },
 {

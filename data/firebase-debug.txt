@@ -21,10 +21,10 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
 ├──────────────┼────────────────────────────┤
 │ App ID:      │                            │
 └──────────────┴────────────────────────────┘
-[36m[1mi  hosting:[22m[39m adding files to version [0/1197] ([1m[32m0%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [199/1172] ([1m[32m16%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [601/1172] ([1m[32m51%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [1009/1172] ([1m[32m86%[39m[22m)
+[36m[1mi  hosting:[22m[39m adding files to version [0/1200] ([1m[32m0%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [200/1170] ([1m[32m17%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [600/1170] ([1m[32m51%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [1016/1170] ([1m[32m86%[39m[22m)
 [36m[1mi  hosting:[22m[39m upload complete
 [32m[1m✔  hosting[prosyariah]:[22m[39m file upload complete
 [36m[1mi  hosting[prosyariah]:[22m[39m finalizing version...
@@ -39,5 +39,5 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
 exit=0
 firestore rules OK
   Robot Auto hidup: 2 akaun · jenis: Isyarat/Champion/Berita, Isyarat/Champion/Berita
-  Robot Auto masuk: 7579 AWC (Berita); 5225 IHH Healthcare (Berita)
-✓ Notifikasi push: 2 akaun dalam Firestore, 1 dengan phone berdaftar, 1 notifikasi dihantar, Robot Auto 2 posisi baharu
+  Robot Auto masuk: 7163 PJBumi (Champion); 1961 IOI Corporation (Berita)
+✓ Notifikasi push: 2 akaun dalam Firestore, 1 dengan phone berdaftar, 2 notifikasi dihantar, Robot Auto 2 posisi baharu

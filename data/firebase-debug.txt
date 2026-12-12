@@ -21,10 +21,10 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
 ├──────────────┼────────────────────────────┤
 │ App ID:      │                            │
 └──────────────┴────────────────────────────┘
-[36m[1mi  hosting[prosyariah]:[22m[39m found 1188 files in [1m_site[22m
-[36m[1mi  hosting:[22m[39m adding files to version [1000/1188] ([1m[32m84%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [397/1175] ([1m[32m33%[39m[22m)
-[36m[1mi  hosting:[22m[39m uploading new files [953/1175] ([1m[32m81%[39m[22m)
+[36m[1mi  hosting[prosyariah]:[22m[39m found 1187 files in [1m_site[22m
+[36m[1mi  hosting:[22m[39m adding files to version [0/1187] ([1m[32m0%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [372/548] ([1m[32m67%[39m[22m)
+[36m[1mi  hosting:[22m[39m uploading new files [547/548] ([1m[32m99%[39m[22m)
 [36m[1mi  hosting:[22m[39m upload complete
 [32m[1m✔  hosting[prosyariah]:[22m[39m file upload complete
 [36m[1mi  hosting[prosyariah]:[22m[39m finalizing version...
@@ -39,5 +39,4 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
 exit=0
 firestore rules OK
   Robot Auto hidup: 2 akaun · jenis: Isyarat/Champion/Berita, Isyarat/Champion/Berita
-  Robot Auto masuk: 4707 Nestle (Malaysia) (Berita)
-✓ Notifikasi push: 2 akaun dalam Firestore, 1 dengan phone berdaftar, 1 notifikasi dihantar, Robot Auto 1 posisi baharu
+✓ Notifikasi push: 2 akaun dalam Firestore, 1 dengan phone berdaftar, 0 notifikasi dihantar, Robot Auto 0 posisi baharu

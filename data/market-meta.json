@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11T10:35+00:00",
+ "generated": "2026-12-12T03:38+00:00",
  "asof": "2026-12-11",
  "provider": "yfinance",
  "count": 1136,
- "priced": 1075,
+ "priced": 1074,
  "islNoPrice": [],
  "scDate": "2026-11-27",
  "bt": {
@@ -35,7 +35,7 @@
    "name": "Momentum MACD",
    "n": 14206,
    "p": 35,
-   "md": 5.0,
+   "md": 5,
    "d25": 2,
    "d75": 10,
    "ev": -0.7
